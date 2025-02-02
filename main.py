@@ -157,7 +157,7 @@ class DQNAgent:
         self.state_size = state_size
         self.action_size = action_size
         self.memory = ReplayBuffer(20000)
-        self.gamma = 0.85
+        self.gamma = 0.95
         self.epsilon = 1.0
         self.epsilon_decay = 0.999
         self.epsilon_min = 0.3
